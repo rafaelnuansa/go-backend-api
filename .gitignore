@@ -1,0 +1,37 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, coverage files
+*.test
+*.out
+coverage.out
+
+# Vendor directory (optional, if you check in vendor)
+vendor/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# Environment files
+.env
+
+# Temporary files / cache
+tmp/
+.air.toml
+
+# OS / editor files
+*.swp
+.DS_Store
+.vscode/
+.idea/
+
+# Build binaries
+*.exe
+*.out
+*.test
